@@ -1,12 +1,12 @@
 {
-  "name": "WioSpor",
-  "description": "Renk gruplarıyla düzenlenmiş canlı TV ve spor kanalları",
-  "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
-  "manifestVersion": 2,
-  "pluginLists": [
-    "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json?t=1795292151"
-  ],
-  "lastUpdated": 1795107082,
-  "pluginCount": 27,
-  "timestamp": 1795107082
+    "name": "WioSpor",
+    "description": "Renk gruplarıyla düzenlenmiş canlı TV ve spor kanalları",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
+    "manifestVersion": 2,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json?t=1796502536"
+    ],
+    "lastUpdated": 1795107082,
+    "pluginCount": 27,
+    "timestamp": 1795107082
 }
