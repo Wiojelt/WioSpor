@@ -2,14 +2,14 @@
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=afb6e7a03fa1",
     "status": 3,
-    "version": 62,
+    "version": 63,
     "name": "0 WioSpor",
     "internalName": "WioSpor",
     "authors": [
       "Wiojelt"
     ],
     "description": "Tüm canlı TV ve spor kanalları tek eklentide. Renk grupları ve alternatif yayın kaynakları.",
-    "fileSize": 846391,
+    "fileSize": 846400,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
     "tvTypes": [
@@ -17,7 +17,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
     "apiVersion": 1,
-    "fileHash": "sha256-eff43c10e5a41748cfc3957051b414b8d96a4742a34d0e2fa96a77f6a5d31c6a"
+    "fileHash": "sha256-906bec09c4e3331161c03f571a104c0149669805baf2fdc3ea3c8517baa8498a"
   },
   {
     "name": "1 v10 Spor",
