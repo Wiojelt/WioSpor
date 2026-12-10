@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=afb6e7a03fa1",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=906bec09c4e3",
     "status": 3,
-    "version": 63,
+    "version": 59,
     "name": "0 WioSpor",
     "internalName": "WioSpor",
     "authors": [
@@ -42,7 +42,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
     "status": 3,
-    "version": 12,
+    "version": 13,
     "name": "ArdaSpor",
     "internalName": "ArdaSpor",
     "authors": [
@@ -204,7 +204,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f",
     "status": 3,
-    "version": 3,
+    "version": 4,
     "name": "JestYayin",
     "internalName": "JestYayin",
     "authors": [
@@ -262,7 +262,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863",
     "status": 3,
-    "version": 9,
+    "version": 10,
     "name": "MahsunSports",
     "internalName": "MahsunSports",
     "authors": [
@@ -280,7 +280,7 @@
     "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=d1bf7dcba3da",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=c9c5ba8d9cae",
     "status": 3,
     "version": 3,
     "name": "NetVGold",
@@ -289,7 +289,7 @@
       "Wiojelt"
     ],
     "description": "NETV Gold uygulamasÄ±nÄ±n doÄŸrulanmÄ±ÅŸ spor kanallarÄ±",
-    "fileSize": 230994,
+    "fileSize": 230988,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
     "tvTypes": [
@@ -297,12 +297,12 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/NetVGold.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d1bf7dcba3da7b13d21850505d7a3e297c0b5cf890fba0d3acfba352a0114b73"
+    "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca",
     "status": 3,
-    "version": 1,
+    "version": 2,
     "name": "PapazSports",
     "internalName": "PapazSports",
     "authors": [
@@ -382,7 +382,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def",
     "status": 3,
-    "version": 14,
+    "version": 15,
     "name": "Taraftarium24",
     "internalName": "Taraftarium24",
     "authors": [
@@ -402,7 +402,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4",
     "status": 3,
-    "version": 3,
+    "version": 4,
     "name": "TRGoals",
     "internalName": "TRGoals",
     "authors": [
@@ -424,7 +424,7 @@
     "internalName": "VionTV",
     "pluginClassName": "dev.wiojelt.viontv.VionTVPlugin",
     "version": 7,
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/VionTV.cs3?v=08946613d2f8",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/VionTV.cs3?v=0ecdb893ac01",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MienTV.webp",
     "authors": [
       "Wiojelt"
@@ -436,8 +436,8 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 161887,
-    "fileHash": "sha256-08946613d2f850489fa4a18be253ab46fe98eba4658f10ab5b7b9fef876ddd42",
+    "fileSize": 161916,
+    "fileHash": "sha256-0ecdb893ac016c5083bba8be4487afac722132f6b7d3c5d9fde4e65cd57bf034",
     "apiVersion": 1
   },
   {
@@ -463,7 +463,7 @@
   {
     "name": "AtomSpor",
     "internalName": "AtomSpor",
-    "version": 2,
+    "version": 3,
     "description": "AtomSporTV canlı spor kanalları ve maç yayınları",
     "authors": [
       "Wiojelt"
@@ -543,7 +543,7 @@
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/NewTVLive.cs3",
     "status": 3,
-    "version": 5,
+    "version": 4,
     "name": "NewTVLive",
     "internalName": "NewTVLive",
     "authors": [
