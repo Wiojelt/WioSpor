@@ -4,10 +4,10 @@
   "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
   "manifestVersion": 2,
   "pluginLists": [
-    "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json?t=1797277939"
+    "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json?t=1797959948"
   ],
-  "lastUpdated": 1797277939,
-  "pluginCount": 27,
-  "timestamp": 1797277939,
+  "lastUpdated": 1797959948,
+  "pluginCount": 30,
+  "timestamp": 1797959948,
   "version": 2
 }
