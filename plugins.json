@@ -2,23 +2,23 @@
   {
     "name": "0 WioSpor",
     "internalName": "WioSpor",
-    "version": 67,
+    "version": 68,
     "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=e8029aba8b92",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=0f42df3b03d6",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/wiospor.png",
     "tvTypes": [
       "Live"
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 870892,
-    "fileHash": "sha256-e8029aba8b92402ae26f25ffe5600859f48f0990c9c98764c3bd315f2901b620",
+    "fileSize": 870804,
+    "fileHash": "sha256-0f42df3b03d600db67f134a88eefee50c0cec6c6d20685ad1f074eab32396155",
     "apiVersion": 1,
-    "hash": "e8029aba8b92402ae26f25ffe5600859f48f0990c9c98764c3bd315f2901b620"
+    "hash": "0f42df3b03d600db67f134a88eefee50c0cec6c6d20685ad1f074eab32396155"
   },
   {
     "name": "1 v10 Spor",
@@ -42,9 +42,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioCanliTV.cs3?v=9c1bce636aa8",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioCanliTV.cs3?v=18a3df56dc03",
     "status": 3,
-    "version": 5,
+    "version": 6,
     "name": "2 WioCanliTV",
     "internalName": "WioCanliTV",
     "pluginClassName": "dev.wiojelt.wiocanlitv.WioCanliTVPlugin",
@@ -52,7 +52,7 @@
       "Wiojelt"
     ],
     "description": "Wiojelt tarafından ❤️💛",
-    "fileSize": 174130,
+    "fileSize": 173966,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
     "tvTypes": [
@@ -60,8 +60,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/WioCanliTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9c1bce636aa87c83a667da8dfce8384adcb275bd909cb97977a5a51651e44ce9",
-    "hash": "9c1bce636aa87c83a667da8dfce8384adcb275bd909cb97977a5a51651e44ce9"
+    "fileHash": "sha256-18a3df56dc034bcd2b3fd1a8ca0a9347a95e206fe8ac46b19bb4e2d5446ae52a",
+    "hash": "18a3df56dc034bcd2b3fd1a8ca0a9347a95e206fe8ac46b19bb4e2d5446ae52a"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66_1797963246",
