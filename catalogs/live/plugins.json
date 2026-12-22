@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=e4302eff29c9",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=84b3996b0da6",
     "status": 3,
     "version": 59,
     "name": "0 WioSpor",
@@ -9,7 +9,7 @@
       "Wiojelt"
     ],
     "description": "Tüm canlı TV ve spor kanalları tek eklentide. Renk grupları ve alternatif yayın kaynakları.",
-    "fileSize": 846426,
+    "fileSize": 870122,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
     "tvTypes": [
@@ -17,7 +17,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
     "apiVersion": 1,
-    "fileHash": "sha256-e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c"
+    "fileHash": "sha256-84b3996b0da6d54aef226e060e9752c42fb8f43e1ef80216185d5290e1ae0b6f"
   },
   {
     "name": "1 v10 Spor",
@@ -424,7 +424,7 @@
     "internalName": "VionTV",
     "pluginClassName": "dev.wiojelt.viontv.VionTVPlugin",
     "version": 7,
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/VionTV.cs3?v=0ecdb893ac01",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/VionTV.cs3?v=7278a794fcb2",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MienTV.webp",
     "authors": [
       "Wiojelt"
@@ -436,8 +436,8 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 161916,
-    "fileHash": "sha256-0ecdb893ac016c5083bba8be4487afac722132f6b7d3c5d9fde4e65cd57bf034",
+    "fileSize": 161914,
+    "fileHash": "sha256-7278a794fcb2e948b13e4e18047232581a62daaac7275920c7264df1802ecb3b",
     "apiVersion": 1
   },
   {
@@ -550,7 +550,7 @@
       "Wiojelt"
     ],
     "description": "NewTV Live · Canlı TV, Türk kanalları, spor, sinema & ulusal yayınlar.",
-    "fileSize": 180687,
+    "fileSize": 180725,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
     "tvTypes": [
@@ -558,6 +558,6 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png",
     "apiVersion": 1,
-    "fileHash": "sha256-14c87b0a0e4208ad437a63f47661315f31ebe809c2d4f6fcf79519b392758390"
+    "fileHash": "sha256-f1eebbc12092a6ec0688a95b974df8157a58cc50d426395246237ecbab409afb"
   }
 ]
